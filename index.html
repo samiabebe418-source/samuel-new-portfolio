@@ -4,142 +4,329 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Samuel's portfolio - Computer Science student and aspiring Full-Stack Developer.">
-  <title>Samuel | Full-Stack Developer</title>
+  <meta name="description" content="Samuel Abebe — Computer Science student at Haramaya University and aspiring Full-Stack Developer.">
+  <meta name="theme-color" content="#07111f">
+  <title>Samuel Abebe | Full-Stack Developer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
+
 <body>
   <div class="page-glow glow-one"></div>
   <div class="page-glow glow-two"></div>
+  <div class="page-glow glow-three"></div>
 
   <header class="header">
     <nav class="nav container">
-      <a class="logo" href="#home">S<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <a class="logo" href="#home" aria-label="Samuel home">S<span>.</span></a>
+
+      <button class="menu-toggle" id="menuToggle"
+        aria-label="Open navigation" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
+
       <div class="nav-links" id="navLinks">
         <a href="#home" class="nav-link active">Home</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#skills" class="nav-link">Skills</a>
         <a href="#projects" class="nav-link">Projects</a>
         <a href="#contact" class="nav-link">Contact</a>
-        <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme">☼</button>
+        <button class="theme-toggle" id="themeToggle"
+          aria-label="Switch color theme">☼</button>
       </div>
     </nav>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero section container" id="home">
       <div class="hero-content reveal">
-        <div class="availability"><span class="status-dot"></span> Learning, building and growing</div>
-        <p class="eyebrow">HELLO, I'M</p>
-        <h1>Samuel<span class="accent">.</span></h1>
-        <h2>I build <span id="typingText" class="accent">web experiences</span><span class="cursor">|</span></h2>
-        <p class="hero-description">
-          I'm a Computer Science student at Haramaya University,
-          passionate about creating useful, modern and interactive web applications.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="btn btn-outline" href="#contact">Let's talk</a>
-          <a class="btn btn-outline" href="Samuel_Abebe_CV.pdf" download>Download my CV ↓</a>
+        <div class="availability">
+          <span class="status-dot"></span>
+          Learning · Building · Growing
         </div>
+
+        <p class="eyebrow">WELCOME TO MY DIGITAL WORLD</p>
+
+        <h1>Samuel<span class="accent">.</span></h1>
+
+        <h2>
+          I'm an aspiring
+          <span id="typingText" class="accent">Full-Stack Developer</span>
+          <span class="cursor">|</span>
+        </h2>
+
+        <p class="hero-description">
+          I'm a Computer Science student at Haramaya University.
+          I enjoy building modern websites, solving problems,
+          and turning creative ideas into useful digital experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">
+            Explore my work <span>↗</span>
+          </a>
+
+          <a class="btn btn-outline" href="#contact">
+            Let's connect
+          </a>
+
+          <a class="btn btn-outline"
+            href="Samuel_Abebe_CV.pdf" download>
+            Download CV ↓
+          </a>
+        </div>
+
         <div class="social-links">
           <a href="mailto:samiabebe418@gmail.com">Email ↗</a>
-          <a href="https://github.com/samiabebe418-source" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-          <a href="https://www.linkedin.com/in/samuel-abebe-0132a9458/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/samiabebe418-source"
+            target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/samuel-abebe-0132a9458/"
+            target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         </div>
       </div>
 
       <div class="hero-visual reveal">
         <div class="photo-orbit orbit-one"></div>
         <div class="photo-orbit orbit-two"></div>
+
         <div class="photo-frame">
-          <img src="image/Futuristic Tech Portrait with Blue Rim Light.png" alt="Samuel's profile photo" class="profile-photo">
-          <div class="photo-fallback" id="photoFallback">S<span>.</span></div>
+          <img
+            src="image/Futuristic Tech Portrait with Blue Rim Light.png"
+            alt="Samuel Abebe profile portrait"
+            class="profile-photo">
+
+          <div class="photo-fallback" id="photoFallback">
+            S<span>.</span>
+          </div>
         </div>
+
         <div class="floating-card card-top">
           <span class="mini-icon">⌘</span>
-          <div><strong>Developer</strong><small>In progress</small></div>
+          <div>
+            <strong>Developer</strong>
+            <small>Building my future</small>
+          </div>
         </div>
+
         <div class="floating-card card-bottom">
           <span class="mini-icon">✦</span>
-          <div><strong>Always learning</strong><small>One project at a time</small></div>
+          <div>
+            <strong>Computer Science</strong>
+            <small>Haramaya University</small>
+          </div>
         </div>
-        <div class="hero-decoration">CODE<br>CREATE<br>REPEAT<span>.</span></div>
+
+        <div class="hero-decoration">
+          CODE<br>CREATE<br>REPEAT<span>.</span>
+        </div>
       </div>
     </section>
 
+    <!-- QUICK INFORMATION -->
+    <section class="stats-section container reveal">
+      <div class="stat-card">
+        <strong>02</strong>
+        <span>Featured projects</span>
+      </div>
+      <div class="stat-card">
+        <strong>2024</strong>
+        <span>University journey began</span>
+      </div>
+      <div class="stat-card">
+        <strong>2028</strong>
+        <span>Expected graduation</span>
+      </div>
+      <div class="stat-card">
+        <strong>∞</strong>
+        <span>Learning mindset</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
     <section class="section container" id="about">
       <div class="section-heading reveal">
         <p class="eyebrow">GET TO KNOW ME</p>
         <h2>About <span class="accent">me</span></h2>
+        <p class="section-description">
+          A student, a creator, and a future software developer.
+        </p>
       </div>
+
       <div class="about-grid">
         <div class="about-card glass-card reveal">
-          <p class="about-lead">I'm a Computer Science student who enjoys turning ideas into real digital experiences.</p>
-          <p>
-            I study at Haramaya University. I am developing my skills in web development
-            and programming through university learning and practical projects.
-            My goal is to become a professional Full-Stack Developer.
+          <p class="about-lead">
+            I enjoy turning ideas into real digital experiences.
           </p>
-          <a href="Samuel_Abebe_CV.pdf" download class="text-link">Download my CV <span>↓</span></a>
+
+          <p>
+            I'm studying Computer Science at Haramaya University.
+            I am developing my programming and web development
+            skills through university learning and practical projects.
+          </p>
+
+          <p>
+            My long-term goal is to become a professional Full-Stack
+            Developer and create software that solves real problems.
+          </p>
+
+          <a href="Samuel_Abebe_CV.pdf" download class="text-link">
+            Download my professional CV <span>↓</span>
+          </a>
         </div>
+
         <div class="about-facts reveal">
-          <div class="fact-card glass-card"><span class="fact-icon">🎓</span><div><strong>Education</strong><p>Computer Science</p></div></div>
-          <div class="fact-card glass-card"><span class="fact-icon">🏛️</span><div><strong>University</strong><p>Haramaya University</p></div></div>
-          <div class="fact-card glass-card"><span class="fact-icon">🚀</span><div><strong>Career goal</strong><p>Full-Stack Developer</p></div></div>
+          <div class="fact-card glass-card">
+            <span class="fact-icon">🎓</span>
+            <div>
+              <strong>Education</strong>
+              <p>Computer Science</p>
+            </div>
+          </div>
+
+          <div class="fact-card glass-card">
+            <span class="fact-icon">🏛️</span>
+            <div>
+              <strong>University</strong>
+              <p>Haramaya University</p>
+            </div>
+          </div>
+
+          <div class="fact-card glass-card">
+            <span class="fact-icon">🚀</span>
+            <div>
+              <strong>Career goal</strong>
+              <p>Full-Stack Developer</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
+    <!-- SKILLS -->
     <section class="section container" id="skills">
       <div class="section-heading reveal">
-        <p class="eyebrow">WHAT I'M LEARNING</p>
-        <h2>My <span class="accent">skills</span></h2>
-        <p class="section-description">Technologies I use and continue to improve through practice.</p>
+        <p class="eyebrow">MY TECHNOLOGY TOOLKIT</p>
+        <h2>Technical <span class="accent">skills</span></h2>
+        <p class="section-description">
+          Technologies I use and continue to improve through practice.
+        </p>
       </div>
+
       <div class="skills-grid">
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">5</span><h3>HTML5</h3><p>Web structure</p></article>
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">3</span><h3>CSS3</h3><p>Styling and responsive design</p></article>
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">JS</span><h3>JavaScript</h3><p>Interactive web pages</p></article>
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">Py</span><h3>Python</h3><p>Programming fundamentals</p></article>
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">Ja</span><h3>Java</h3><p>Object-oriented programming</p></article>
-        <article class="skill-card glass-card reveal"><span class="skill-symbol">SQL</span><h3>MySQL</h3><p>Database management</p></article>
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">5</span>
+          <h3>HTML5</h3>
+          <p>Web structure and semantic markup</p>
+          <span class="skill-category">FRONTEND</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">3</span>
+          <h3>CSS3</h3>
+          <p>Styling and responsive design</p>
+          <span class="skill-category">FRONTEND</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">JS</span>
+          <h3>JavaScript</h3>
+          <p>DOM manipulation and interactivity</p>
+          <span class="skill-category">FRONTEND</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">Py</span>
+          <h3>Python</h3>
+          <p>Programming and problem-solving</p>
+          <span class="skill-category">PROGRAMMING</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">Ja</span>
+          <h3>Java</h3>
+          <p>Object-oriented programming</p>
+          <span class="skill-category">PROGRAMMING</span>
+        </article>
+
+        <article class="skill-card glass-card reveal">
+          <span class="skill-symbol">SQL</span>
+          <h3>MySQL</h3>
+          <p>Relational database management</p>
+          <span class="skill-category">DATABASE</span>
+        </article>
+      </div>
+
+      <div class="tools-strip reveal">
+        <span>TOOLS I USE</span>
+        <div>
+          <b>Git</b>
+          <b>GitHub</b>
+          <b>VS Code</b>
+          <b>MySQL Workbench</b>
+        </div>
       </div>
     </section>
 
+    <!-- PROJECTS -->
     <section class="section container" id="projects">
       <div class="section-heading reveal">
-        <p class="eyebrow">SOME THINGS I'VE BUILT</p>
+        <p class="eyebrow">MY SELECTED WORK</p>
         <h2>Featured <span class="accent">projects</span></h2>
-        <p class="section-description">Practical work that helps me grow as a developer.</p>
+        <p class="section-description">
+          Practical projects that help me grow as a developer.
+        </p>
       </div>
+
       <div class="projects-grid">
+
         <article class="project-card glass-card reveal">
           <div class="project-visual freshman-visual">
             <div class="project-window">
-              <div class="window-dots"><i></i><i></i><i></i></div>
+              <div class="window-dots">
+                <i></i><i></i><i></i>
+              </div>
               <div class="mock-title">HARAMAYA UNIVERSITY</div>
-              <div class="mock-subtitle">Freshman Learning Website</div>
+              <div class="mock-subtitle">
+                Freshman Learning Website
+              </div>
               <div class="mock-subjects">
-                <span>English</span><span>Physics</span><span>Maths</span>
-                <span>Logic</span><span>Psychology</span><span>Geography</span>
+                <span>English</span>
+                <span>Physics</span>
+                <span>Maths</span>
+                <span>Logic</span>
+                <span>Psychology</span>
+                <span>Geography</span>
               </div>
             </div>
             <span class="project-number">01</span>
           </div>
+
           <div class="project-info">
             <p class="project-type">EDUCATION · WEB DEVELOPMENT</p>
             <h3>Haramaya Freshman Website</h3>
-            <p>A learning website designed to help Haramaya University freshman students access subject notes, chapters and practice materials.</p>
-            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <a class="project-link" href="https://haramaya-freshman-website.vercel.app/" target="_blank" rel="noopener noreferrer">View live project <span>↗</span></a>
+            <p>
+              A learning platform designed to help Haramaya University
+              freshman students access subject notes, chapters,
+              and practice materials.
+            </p>
+
+            <div class="tag-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a class="project-link"
+              href="https://haramaya-freshman-website.vercel.app/"
+              target="_blank" rel="noopener noreferrer">
+              Explore live project <span>↗</span>
+            </a>
           </div>
         </article>
 
@@ -147,45 +334,97 @@
           <div class="project-visual portfolio-visual">
             <div class="portfolio-preview">
               <span class="preview-logo">S.</span>
-              <div class="preview-lines"><i></i><i></i><i></i></div>
+              <div class="preview-lines">
+                <i></i><i></i><i></i>
+              </div>
               <div class="preview-button">MY PORTFOLIO</div>
             </div>
             <span class="project-number">02</span>
           </div>
+
           <div class="project-info">
             <p class="project-type">PERSONAL BRAND · WEB DEVELOPMENT</p>
             <h3>Personal Portfolio</h3>
-            <p>A responsive personal website to introduce myself, showcase my skills, share projects and connect with other developers.</p>
-            <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <a class="project-link" href="#home">You're viewing it now <span>↗</span></a>
+            <p>
+              A responsive website introducing me, showcasing my
+              technical skills and projects, and providing ways
+              to connect with me.
+            </p>
+
+            <div class="tag-list">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <a class="project-link"
+              href="https://samuel-new-portfolio.vercel.app/"
+              target="_blank" rel="noopener noreferrer">
+              Visit live portfolio <span>↗</span>
+            </a>
           </div>
         </article>
+
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section class="contact-section section" id="contact">
       <div class="container">
         <div class="section-heading reveal">
-          <p class="eyebrow">HAVE A PROJECT OR AN IDEA?</p>
-          <h2>Let's work <span class="accent">together</span></h2>
-          <p class="section-description">Have a question, opportunity or idea? Send me a message.</p>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Let's build something <span class="accent">great</span></h2>
+          <p class="section-description">
+            Have a question, opportunity, or idea? I'd love to hear from you.
+          </p>
         </div>
+
         <div class="contact-grid">
           <div class="contact-info glass-card reveal">
             <h3>Get in touch</h3>
-            <p>I'm happy to connect, learn and discuss interesting projects.</p>
-            <a class="contact-email" href="mailto:samiabebe418@gmail.com">samiabebe418@gmail.com ↗</a>
-            <div class="contact-note"><span class="status-dot"></span> Open to learning and collaboration</div>
+            <p>
+              I'm interested in learning, collaboration,
+              and exciting software development projects.
+            </p>
+
+            <a class="contact-email"
+              href="mailto:samiabebe418@gmail.com">
+              samiabebe418@gmail.com ↗
+            </a>
+
+            <div class="contact-note">
+              <span class="status-dot"></span>
+              Open to learning and collaboration
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://github.com/samiabebe418-source"
+                target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="https://www.linkedin.com/in/samuel-abebe-0132a9458/"
+                target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
           </div>
-          <form class="contact-form glass-card reveal" id="contactForm">
+
+          <form class="contact-form glass-card" id="contactForm">
             <label for="name">Your name</label>
-            <input id="name" name="name" type="text" placeholder="Enter your name" required>
+            <input id="name" name="name" type="text"
+              placeholder="Enter your name" required>
+
             <label for="email">Your email</label>
-            <input id="email" name="email" type="email" placeholder="Enter your email" required>
+            <input id="email" name="email" type="email"
+              placeholder="Enter your email" required>
+
             <label for="message">Your message</label>
-            <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..." required></textarea>
-            <button class="btn btn-primary submit-btn" type="submit">Send message <span>↗</span></button>
-            <p class="form-note" id="formNote" aria-live="polite">Your email app will open with your message ready to send.</p>
+            <textarea id="message" name="message" rows="5"
+              placeholder="Tell me about your idea..." required></textarea>
+
+            <button class="btn btn-primary submit-btn" type="submit">
+              Send message <span>↗</span>
+            </button>
+
+            <p class="form-note" id="formNote" aria-live="polite">
+              Your email application will open with your message ready.
+            </p>
           </form>
         </div>
       </div>
